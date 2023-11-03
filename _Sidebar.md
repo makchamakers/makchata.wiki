@@ -1,4 +1,5 @@
 # 1.[🏠Home](https://github.com/makchamakers/makchata/wiki)
+[Home 바로가기](https://github.com/makchamakers/makchata/wiki)
 
 # 2.🤝팀 협업 방식
 - [커뮤니케이션 방식](https://github.com/makchamakers/makchata/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%B0%A9%EC%8B%9D)

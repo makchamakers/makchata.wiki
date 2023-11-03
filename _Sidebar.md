@@ -4,6 +4,13 @@
 - [개발 컨벤션](https://github.com/makchamakers/makchata/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 # 3.회의록
 ### 2023년 10월
+- [2023.10.18 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.18-테오의-스프린트-Day1)
+- [2023.10.19 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.19-테오의-스프린트-Day2)
+- [2023.10.20 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.20-테오의-스프린트-Day3)
+- [2023.10.21 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.21-테오의-스프린트-Day4)
+- [2023.10.22 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.22-테오의-스프린트-Day5)
+- [2023.10.23 테오의 스프린트 Day1](https://github.com/makchamakers/makchata/wiki/2023.10.23-테오의-스프린트-Day6)
+
 ### 2023년 11월
 - [2023.11.03 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.03-정기회의)
 - [2023.11.06 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.06-정기회의)

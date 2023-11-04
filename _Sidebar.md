@@ -23,8 +23,8 @@
 - [2023.11.27 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.27-정기회의)
 
 # 4.🏃스프린트 회고록
-- [Sprint1 - 데모]()
-- [Sprint2 - 데모 수정]()
+- [Sprint1 - 데모](https://github.com/makchamakers/makchata/wiki/4.Sprint1-데모)
+- [Sprint2 - 데모 수정](https://github.com/makchamakers/makchata/wiki/4.Sprint2-데모-수정)
 
 # 5.📝개인별 정리페이지
 - [까를로스](https://github.com/makchamakers/makchata/wiki/개인페이지-까를로스)

@@ -22,7 +22,7 @@
 - [2023.11.20 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.20-정기회의)
 - [2023.11.27 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.27-정기회의)
 
-# 4.스프린트 회고
+# 4.🏃스프린트 회고록
 - [Sprint1 - 데모]()
 - [Sprint2 - 데모 수정]()
 

@@ -23,7 +23,7 @@
 - [2023.11.27 정기회의](https://github.com/makchamakers/makchata/wiki/2023.11.27-정기회의)
 
 # 4.📝개인별 정리페이지
-- [까를로스]()
-- [녕녕]()
-- [진진]()
-- [태평]()
+- [까를로스](https://github.com/makchamakers/makchata/wiki/개인페이지-까를로스)
+- [녕녕](https://github.com/makchamakers/makchata/wiki/개인페이지-녕녕)
+- [진진](https://github.com/makchamakers/makchata/wiki/개인페이지-진진)
+- [태평](https://github.com/makchamakers/makchata/wiki/개인페이지-태평)

@@ -27,7 +27,7 @@
 - [Sprint2 - 데모 수정](https://github.com/makchamakers/makchata/wiki/4.Sprint2-‐-데모-수정)
 
 # 5.📝개인별 정리페이지
-- [까를로스](https://github.com/makchamakers/makchata/wiki/개인페이지-까를로스)
-- [녕녕](https://github.com/makchamakers/makchata/wiki/개인페이지-녕녕)
-- [진진](https://github.com/makchamakers/makchata/wiki/개인페이지-진진)
-- [태평](https://github.com/makchamakers/makchata/wiki/개인페이지-태평)
+- [까를로스](https://github.com/makchamakers/makchata/wiki/5.개인페이지-까를로스)
+- [녕녕](https://github.com/makchamakers/makchata/wiki/5.개인페이지-녕녕)
+- [진진](https://github.com/makchamakers/makchata/wiki/5.개인페이지-진진)
+- [태평](https://github.com/makchamakers/makchata/wiki/5.개인페이지-태평)

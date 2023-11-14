@@ -31,3 +31,6 @@
 - [녕녕](https://github.com/makchamakers/makchata/wiki/개인페이지-녕녕)
 - [진진](https://github.com/makchamakers/makchata/wiki/개인페이지-진진)
 - [태평](https://github.com/makchamakers/makchata/wiki/개인페이지-태평)
+
+# 6. 😎기타 페이지
+- [터미널 더 편하게 쓰기](https://github.com/makchamakers/makchata/wiki/%ED%84%B0%EB%AF%B8%EB%84%90-%EB%8D%94-%ED%8E%B8%ED%95%98%EA%B2%8C-%EC%93%B0%EA%B8%B0)
